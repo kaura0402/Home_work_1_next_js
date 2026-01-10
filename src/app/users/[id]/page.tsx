@@ -12,7 +12,7 @@ interface Props {
 }
 
 export default async function UserDetailsPage({ params }: Props) {
-    // Очікуємо отримання params (у Next.js 15 це Promise)
+    // Очікуємо отримання params (у Next.js  це Promise)
     const { id } = await params;
 
     // Отримуємо дані конкретного користувача за ID
@@ -32,8 +32,7 @@ export default async function UserDetailsPage({ params }: Props) {
             <p><strong>Username:</strong> {user.username}</p>
             <p><strong>Email:</strong> {user.email}</p>
 
-            {/* Додатково можна вивести посилання на пости цього юзера,
-          якщо захочете розширити логіку пізніше */}
+
         </div>
     );
 }
